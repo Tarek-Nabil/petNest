@@ -1,17 +1,85 @@
-# pet_nest
+# 🐾 Pet Nest
 
-A new Flutter project.
+Pet Nest is a modern Flutter application designed to help pet owners manage and care for their pets with an intuitive and user-friendly interface.
 
-## Getting Started
+## ✨ Features
 
-This project is a starting point for a Flutter application.
+- 🔐 User Authentication (Firebase Authentication)
+- 👤 User Registration & Login
+- 📝 User Profile Management
+- 🐶 Browse Pets
+- ❤️ Favorite Pets
+- ⚙️ Settings Screen
+- 🔥 Firebase Firestore Integration
+- 📱 Responsive UI
+- 🎨 Clean Material Design
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Built With
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
+- Firebase Authentication
+- Cloud Firestore
+- Material Design
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📂 Project Structure
+
+```
+lib/
+├── core/
+│   ├── theme/
+│   ├── widgets/
+│   └── utils/
+├── feature/
+│   ├── auth/
+│   ├── home/
+│   ├── profile/
+│   └── settings/
+└── main.dart
+```
+
+## 🚀 Getting Started
+
+### Clone the repository
+
+```bash
+git clone https://github.com/Tarek-Nabil/petNest.git
+```
+
+### Install dependencies
+
+```bash
+flutter pub get
+```
+
+### Run the application
+
+```bash
+flutter run
+```
+
+## 🔥 Firebase Setup
+
+1. Create a Firebase project.
+2. Enable **Authentication** (Email & Password).
+3. Enable **Cloud Firestore**.
+4. Download the Firebase configuration files.
+5. Run the app.
+
+## 📸 Screenshots
+
+Add screenshots of your application here.
+
+| Login | Home | Profile |
+|-------|------|----------|
+| Screenshot | Screenshot | Screenshot |
+
+## 👨‍💻 Developer
+
+**Tarek Nabil**
+
+- GitHub: https://github.com/Tarek-Nabil
+
+---
+
+⭐ If you like this project, don't forget to give it a star.
