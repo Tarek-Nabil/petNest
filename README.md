@@ -66,13 +66,6 @@ flutter run
 4. Download the Firebase configuration files.
 5. Run the app.
 
-## 📸 Screenshots
-
-Add screenshots of your application here.
-
-| Login | Home | Profile |
-|-------|------|----------|
-| Screenshot | Screenshot | Screenshot |
 
 ## 👨‍💻 Developer
 
